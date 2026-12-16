@@ -58,7 +58,6 @@ dependencies {
     implementation(libs.sqlcipher.android)
     implementation(libs.androidx.sqlite.ktx)
 
-    // Biometric & Coroutines
-    implementation(libs.androidx.biometric)
+    // Coroutines
     implementation(libs.kotlinx.coroutines.android)
 }
