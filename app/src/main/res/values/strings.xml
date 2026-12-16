@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChatVault</string>
+    <string name="nls_service_label">ChatVault Notification Sync</string>
+    <string name="accessibility_service_label">ChatVault Live Chat Sync</string>
+    <string name="accessibility_service_description">Strictly scoped to WhatsApp to back up your own outgoing and live chat messages locally.</string>
+</resources>
